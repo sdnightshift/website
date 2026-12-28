@@ -70,12 +70,12 @@
 
     <main class="flex-grow bg-white">
         <section class="bg-slate-50 py-12 md:py-16 border-b border-slate-200 text-center">
-            <div class="max-w-3xl mx-auto px-6"><h1 class="text-3xl md:text-5xl font-extrabold tracking-tight">App Privacy Policy</h1><p class="text-slate-500 mt-4 font-medium uppercase tracking-widest text-xs">Puzzle Collector – Last updated: 27 December 2026</p></div>
+            <div class="max-w-3xl mx-auto px-6"><h1 class="text-3xl md:text-5xl font-extrabold tracking-tight">App Privacy Policy</h1><p class="text-slate-500 mt-4 font-medium uppercase tracking-widest text-xs">Puzzle Collector – Last updated: 28 December 2026</p></div>
         </section>
 
         <section class="py-16">
             <div class="max-w-3xl mx-auto px-6 text-slate-700 leading-relaxed space-y-12">
-                <div><p class="text-lg">Puzzle Collector initially stores your collection locally. This policy explains processing for the online catalog, voluntary contributions, iCloud, Google Drive, purchases and optional diagnostics. Section 5 covers AI research in older versions.</p></div>
+                <div><p class="text-lg">Puzzle Collector initially stores your collection locally. This policy explains processing for the online catalog, voluntary contributions, iCloud, Google Drive, purchases and optional diagnostics.</p></div>
 
                 <div>
                     <h2 class="text-2xl font-bold text-slate-900 mb-4">1. Controller and scope</h2>
@@ -90,7 +90,7 @@
                     <div class="space-y-4">
                         <p>The app does not require registration with your name, email address or password. Your collection is initially stored in the protected app area on your device: puzzle titles, brand, series, artist, piece count, dimensions, article number, barcode, ownership and solving status, storage location, notes, colours, dates, images, solving times and logbook entries. Settings and export templates are also stored locally.</p>
                         <p><strong>External processing depends on the features you use:</strong> catalog lookups, voluntary catalog contributions, manually requested iCloud or Google Drive backups, purchases, and separately permitted analytics and crash reporting. Your private collection is not uploaded as a whole to our Supabase catalog.</p>
-                        <p>For voluntary catalog contributions, Supabase creates a technical pseudonymous session with a random user identifier when needed; session credentials are stored locally. This is not a personally registered account, but it can link requests from the same installation. A normal catalog lookup does not require a new such session. See section 5 for AI research in older versions. RevenueCat and Firebase use their own technical identifiers.</p>
+                        <p>For voluntary catalog contributions, Supabase creates a technical pseudonymous session with a random user identifier when needed; session credentials are stored locally. This is not a personally registered account, but it can link requests from the same installation. A normal catalog lookup does not require a new such session. RevenueCat and Firebase use their own technical identifiers.</p>
                         <p>The legal basis for requested core functions is Article 6(1)(b) GDPR; strictly necessary access to your device falls under Section 25(2)(2) of the German TDDDG. The bases for voluntary additional processing are described below.</p>
                     </div>
                 </div>
@@ -114,22 +114,7 @@
                 </div>
 
                 <div>
-                    <h2 id="legacy-ai-research" class="text-2xl font-bold text-slate-900 mb-4">5. Older versions: AI research using OpenAI and web search</h2>
-                    <div class="space-y-4">
-                        <p>From version 1.0.2, build 96, AI research is unavailable in the app. The following information applies to older versions through 1.0.2, build 95, that offer this feature, and to requests already processed.</p>
-                        <p><strong>Optional AI research starts only after you expressly enable it.</strong> Before the first search, the app explains which data will be processed. You can choose “Continue without AI”; manual entry remains available. Your choice is stored on the device. Once you have agreed, the app may automatically research a valid barcode after a catalog miss, including during batch scanning, provided Premium and the feature are available. You do not need to confirm each individual search again.</p>
-                        <p>You can turn the feature off or enable it later under <strong>Settings → About Puzzle Collector → AI-assisted catalog search</strong>. Turning it off prevents newly started AI searches. Requests already sent to service providers may still be processed; turning the feature off does not automatically erase data already sent. Withdrawal does not affect the lawfulness of processing before withdrawal.</p>
-                        <p>Supabase forwards only the product identifier (GTIN) and app language as user inputs to the OpenAI API to research publicly available product information. OpenAI may use its web search and associated search providers; search terms may include the barcode. <strong>Our AI integration does not forward photos, crops, recognised free text, private notes, storage locations, solving times, your private collection, your Supabase user identifier or your device IP address to OpenAI.</strong> OpenAI receives the technical connection from our backend.</p>
-                        <p>The provider for EEA customers is OpenAI Ireland Ltd., Ireland; OpenAI companies and subprocessors, including in the United States, may be involved. The feature produces editable and potentially incomplete or incorrect suggestions for titles, brands, piece counts, dimensions and other product details. It does not make automated decisions about people or build personality profiles.</p>
-                        <p>The API request uses <code>store: false</code>. This does not mean there is no retention: OpenAI states that abuse-monitoring logs may normally be kept for up to 30 days, or longer where legally required. API data is not used for model training by default according to OpenAI; explicit data-sharing opt-in would be an exception. Web search may involve further processing by search providers. See <a href="https://developers.openai.com/api/docs/guides/your-data" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">OpenAI – Data controls</a>.</p>
-                        <p>For research and abuse prevention, Supabase stores the GTIN, app language, pseudonymous user identifier, a hash of the IP address, a hash of the purchase origin, the purchase environment (production or sandbox), timestamps, result status, product suggestion and token usage. Short-lived access counters limit verification requests per session, IP address and purchase origin. Hashes are pseudonymous identifiers, not guaranteed anonymisation. New source URLs and quotations are used only during research to check plausibility and removed before saving the suggestion and returning it to the app.</p>
-                        <p>A suggestion may be reused from cache for seven days, an empty result for 24 hours and a technical error for 60 seconds. <strong>These are reuse periods, not automatic log-deletion periods.</strong> The current process does not automatically delete saved research attempts when the cache expires. They remain until separately deleted; retention criteria are abuse prevention, investigating errors and cost control. The necessary duration must be reviewed regularly and personal associations that are no longer needed must be removed.</p>
-                        <p>Where optional AI research involves personal data, its legal basis is your consent under Article 6(1)(a) GDPR; Section 25(1) TDDDG applies to device access that requires consent. Necessary validation of the Premium entitlement you request relies on Article 6(1)(b) GDPR. Abuse prevention, technical error investigation and cost control rely on Article 6(1)(f) GDPR; our legitimate interest is a secure and reliably available service. In those older versions, AI research, catalog contributions, analytics and crash reports could be selected independently.</p>
-                    </div>
-                </div>
-
-                <div>
-                    <h2 class="text-2xl font-bold text-slate-900 mb-4">6. Voluntary catalog contributions and corrections</h2>
+                    <h2 class="text-2xl font-bold text-slate-900 mb-4">5. Voluntary catalog contributions and corrections</h2>
                     <div class="space-y-4">
                         <p>Only with your separate consent may the app submit product details to the shared catalog when you save or change a puzzle. These include GTIN, titles and title languages, brand, artist, series, article number, product market, and the quantity, piece count and dimensions of included puzzles.</p>
                         <p>Processing also involves the technical Supabase user identifier, app language, changed fields, revision/request identifiers and timestamps. Technical access information and IP hashes are used to limit submissions. Contributions exclude images, private notes, storage locations, ownership status, solving times and sales data. Please do not put personal information into product fields.</p>
@@ -140,7 +125,7 @@
                 </div>
 
                 <div>
-                    <h2 class="text-2xl font-bold text-slate-900 mb-4">7. Optional cloud backups</h2>
+                    <h2 class="text-2xl font-bold text-slate-900 mb-4">6. Optional cloud backups</h2>
                     <div class="space-y-4">
                         <p>In version 1.0.2 you can manually create and restore cloud backups. A backup can contain your collection, images, logbook entries and selected settings. Restoring replaces the current app data with the backup. The app attempts to retain the three most recent cloud backups. Your private collection remains separate from the Supabase catalog.</p>
                         <p>On supported Apple devices, backups are stored in the private CloudKit database of your Apple/iCloud account. The provider is <a href="https://www.apple.com/legal/privacy/en-ww/" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Apple</a>. Apple processes account and iCloud data under its own terms. We do not gain access to your private CloudKit database through this feature.</p>
@@ -150,7 +135,7 @@
                 </div>
 
                 <div>
-                    <h2 class="text-2xl font-bold text-slate-900 mb-4">8. Voluntary usage analytics with Firebase Analytics</h2>
+                    <h2 class="text-2xl font-bold text-slate-900 mb-4">7. Voluntary usage analytics with Firebase Analytics</h2>
                     <div class="space-y-4">
                         <p>Firebase Analytics starts disabled and is enabled only after separate consent. You can change your choice in Settings at any time. App functions remain available without analytics.</p>
                         <p>Data includes a pseudonymous app-instance identifier, technical app/device/session details, and categorised screen views and interaction events. These cover onboarding, single/batch capture, barcode and OCR flows, catalog matches, saving and status changes, logbook use, filters and sorting, imports/exports, backups, purchase screens and purchase outcomes. Values include fixed categories, counts and, for purchases, product identifier, price and currency.</p>
@@ -160,26 +145,25 @@
                 </div>
 
                 <div>
-                    <h2 class="text-2xl font-bold text-slate-900 mb-4">9. Voluntary crash reports with Firebase Crashlytics</h2>
+                    <h2 class="text-2xl font-bold text-slate-900 mb-4">8. Voluntary crash reports with Firebase Crashlytics</h2>
                     <div class="space-y-4">
                         <p>Crashlytics is enabled separately from Analytics and only with your express consent, which you can withdraw in Settings. The app removes unsent reports when you decline or withdraw and before a fresh opt-in, to avoid later uploading reports created before consent.</p>
                         <p>Reports may include error type, message, stack trace, timestamp, app/OS version, device model and technical installation identifiers. The app adds no custom user ID or collection fields. Error messages may nevertheless contain technical context; we do not guarantee that every error text is entirely free of content.</p>
-                        <p>The provider is Google/Firebase as in section 8. Firebase states that crash stack traces and associated identifiers are retained for 90 days before removal from live and backup systems begins. See <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Firebase – Privacy and Security</a>. The legal basis is Article 6(1)(a) GDPR and Section 25(1) TDDDG.</p>
+                        <p>The provider is Google/Firebase as in section 7. Firebase states that crash stack traces and associated identifiers are retained for 90 days before removal from live and backup systems begins. See <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Firebase – Privacy and Security</a>. The legal basis is Article 6(1)(a) GDPR and Section 25(1) TDDDG.</p>
                     </div>
                 </div>
 
                 <div>
-                    <h2 class="text-2xl font-bold text-slate-900 mb-4">10. Premium, store purchases and RevenueCat</h2>
+                    <h2 class="text-2xl font-bold text-slate-900 mb-4">9. Premium, store purchases and RevenueCat</h2>
                     <div class="space-y-4">
                         <p>Depending on the store offering, Premium may be purchased as a monthly subscription, annual subscription or one-time purchase. We use RevenueCat, Inc., United States, and the relevant store to display, validate and restore entitlements. The free limit covers 25 stored puzzles in total, including wishlist, completed and sold entries.</p>
                         <p>RevenueCat processes an automatically generated pseudonymous App User ID, technical device/app information, and store, product identifier, receipt or purchase token, purchase timestamps, subscription term, renewal/expiry information and entitlement status. RevenueCat may infer the approximate country from the IP address. We do not send a custom account ID, email address or collection content. See <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">RevenueCat – Privacy Policy</a>. Processing may take place in the United States.</p>
-                        <p>Only older versions through 1.0.2, build 95, with AI search enabled send an Apple-signed purchase proof from the iOS app to our Supabase backend. It checks the signature, app, product and purchase environment and cross-checks the transaction and active entitlement with RevenueCat. This involves transaction and original transaction identifiers and purchase and entitlement status. An authorisation valid for no more than five minutes is bound to the technical Supabase session and hashed purchase origin. This function does not store the raw proof or transaction numbers in AI usage records or forward them to OpenAI. Older Android builds may send the product ID and Google Play purchase token to Supabase for this purpose.</p>
                         <p>Payment is handled by <a href="https://www.apple.com/legal/privacy/en-ww/" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Apple</a> or <a href="https://policies.google.com/privacy?hl=en" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Google</a>. We do not receive full card or bank details. Legal bases are Article 6(1)(b) GDPR for offers and contract performance and Article 6(1)(f) for purchase verification and abuse prevention. Retention depends on providing and restoring the purchased entitlement, resolving purchase disputes and statutory recordkeeping; subscription expiry or uninstalling the app does not automatically erase purchase records.</p>
                     </div>
                 </div>
 
                 <div>
-                    <h2 class="text-2xl font-bold text-slate-900 mb-4">11. Imports, exports, sharing and store reviews</h2>
+                    <h2 class="text-2xl font-bold text-slate-900 mb-4">10. Imports, exports, sharing and store reviews</h2>
                     <div class="space-y-4">
                         <p>Excel files, PDFs, images, sale text and local backups are processed or created on your device. Selected content is passed to another app, recipient, clipboard or cloud service only when you initiate sharing/copying or choose a destination. Those recipients process data under their own terms. Deleting a puzzle does not automatically remove these files.</p>
                         <p>The app may request the system store-review dialog. The store decides whether to display it and processes any review submitted. The app does not learn whether or how you rated it. The legal basis for transfer functions you request is Article 6(1)(b) GDPR.</p>
@@ -187,7 +171,7 @@
                 </div>
 
                 <div>
-                    <h2 class="text-2xl font-bold text-slate-900 mb-4">12. Retention, deletion and permissions</h2>
+                    <h2 class="text-2xl font-bold text-slate-900 mb-4">11. Retention, deletion and permissions</h2>
                     <div class="space-y-4">
                         <p>Local content remains until you delete it in the app or remove local app data. Uninstalling does not erase iCloud, Google Drive, Supabase, Firebase, RevenueCat or store records or files already exported. Accidentally deleted entries may temporarily remain available for Undo. Operating-system backups depend on your device settings.</p>
                         <p>The relevant sections describe external data. There is currently no general function that deletes all technical identifiers and logs across every service at once. For further requests, contact us preferably before uninstalling so association with the technical session may still be possible. We do not ask for additional identity information when it is unnecessary to handle a request.</p>
@@ -196,15 +180,15 @@
                 </div>
 
                 <div>
-                    <h2 class="text-2xl font-bold text-slate-900 mb-4">13. Recipients and processing outside the EEA</h2>
+                    <h2 class="text-2xl font-bold text-slate-900 mb-4">12. Recipients and processing outside the EEA</h2>
                     <div class="space-y-4">
-                        <p>Depending on use, recipients include Supabase, Google/Firebase, RevenueCat, Apple and Google as store operators, and file/cloud recipients you select. Older versions with AI research may also involve OpenAI and web-search providers (see section 5). Service providers may act as processors; store and account services also process data under their own responsibility.</p>
-                        <p>Processing outside the European Economic Area, especially in the United States and Singapore, is possible. Transfers require the conditions of Articles 44 onwards GDPR, such as an applicable adequacy decision or appropriate safeguards including EU Standard Contractual Clauses. General contractual information is available from <a href="https://supabase.com/legal/dpa" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Supabase</a>, <a href="https://openai.com/policies/data-processing-addendum/" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">OpenAI</a>, <a href="https://firebase.google.com/terms/data-processing-terms" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Firebase</a> and <a href="https://www.revenuecat.com/dpa" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">RevenueCat</a>. These general materials do not promise exclusively European processing. Details and a copy of the safeguards applicable to a particular transfer can be requested using the contact above.</p>
+                        <p>Depending on use, recipients include Supabase, Google/Firebase, RevenueCat, Apple and Google as store operators, and file/cloud recipients you select. Service providers may act as processors; store and account services also process data under their own responsibility.</p>
+                        <p>Processing outside the European Economic Area, especially in the United States and Singapore, is possible. Transfers require the conditions of Articles 44 onwards GDPR, such as an applicable adequacy decision or appropriate safeguards including EU Standard Contractual Clauses. General contractual information is available from <a href="https://supabase.com/legal/dpa" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Supabase</a>, <a href="https://firebase.google.com/terms/data-processing-terms" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Firebase</a> and <a href="https://www.revenuecat.com/dpa" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">RevenueCat</a>. These general materials do not promise exclusively European processing. Details and a copy of the safeguards applicable to a particular transfer can be requested using the contact above.</p>
                     </div>
                 </div>
 
                 <div>
-                    <h2 class="text-2xl font-bold text-slate-900 mb-4">14. Your rights and withdrawal</h2>
+                    <h2 class="text-2xl font-bold text-slate-900 mb-4">13. Your rights and withdrawal</h2>
                     <div class="space-y-4">
                         <p>Subject to legal conditions, you have rights of access, rectification, erasure, restriction, portability and complaint to a data-protection supervisory authority. The authority for private providers at our location is the Bavarian State Office for Data Protection Supervision; you may also contact another competent authority.</p>
                         <p><strong>For processing based on legitimate interests, you may object for reasons relating to your particular situation (Article 21 GDPR).</strong> Consent for analytics, crash reports and catalog contributions can be withdrawn independently in Settings with future effect. Previous lawful processing remains unaffected.</p>
@@ -213,7 +197,7 @@
                 </div>
 
                 <div>
-                    <h2 class="text-2xl font-bold text-slate-900 mb-4">15. Minors and changes</h2>
+                    <h2 class="text-2xl font-bold text-slate-900 mb-4">14. Minors and changes</h2>
                     <div class="space-y-4">
                         <p>The app is not specifically directed at children. In app versions with the age prompt, the app asks you to declare whether you are at least 16 before enabling optional usage analytics, crash reports or catalog contributions. The confirmation is stored locally, no date of birth is collected, and the age declaration is not sent to these services. Without confirmation these permissions remain disabled. You can reset the declaration in Settings to withdraw these permissions. Purchases are subject to statutory representation rules and store requirements.</p>
                         <p>We update this policy when functions, services or legal requirements change. A new version does not replace required consent; we provide separate information about new processing requiring consent.</p>
