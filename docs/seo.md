@@ -22,7 +22,7 @@ Die Produktseiten erklären direkt im HTML, für wen die App gedacht ist und
 was sie kann. Bei unveröffentlichten Apps ist der geplante Umfang erkennbar.
 Die FAQs beantworten konkrete Fragen zu Gratislimits, Exporten und dem Umgang
 mit App-Daten. Die Antworten lassen sich ohne JavaScript und mit der Tastatur
-öffnen. BrainEase und Puzzle Collector verknüpfen die sichtbaren Screenshots
+öffnen. BrainEase und Puzzle Organizer verknüpfen die sichtbaren Screenshots
 auch über strukturierte App-Daten.
 
 Die strukturierten App-Daten beschreiben die Produkte. Es werden keine Preise,
