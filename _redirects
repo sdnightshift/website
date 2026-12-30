@@ -1,0 +1,11 @@
+# Cloudflare Pages 301-Weiterleitungen nach Umbenennung von Puzzle Collector zu Puzzle Organizer
+/apps/puzzlecollector/index.html /apps/puzzleorganizer/ 301
+/apps/puzzlecollector/index.en.html /apps/puzzleorganizer/index.en 301
+/apps/puzzlecollector/datenschutz.html /apps/puzzleorganizer/datenschutz 301
+/apps/puzzlecollector/datenschutz.en.html /apps/puzzleorganizer/datenschutz.en 301
+/apps/puzzlecollector/agb.html /apps/puzzleorganizer/agb 301
+/apps/puzzlecollector/agb.en.html /apps/puzzleorganizer/agb.en 301
+/apps/puzzlecollector/download.html /apps/puzzleorganizer/download 301
+/apps/puzzlecollector/* /apps/puzzleorganizer/:splat 301
+/assets/images/apps/puzzlecollector/puzzlecollector_logo.png /assets/images/apps/puzzleorganizer/puzzleorganizer_logo.png 301
+/assets/images/apps/puzzlecollector/* /assets/images/apps/puzzleorganizer/:splat 301
